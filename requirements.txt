@@ -1,3 +1,5 @@
-flask 
-pandas
+flask
 scikit-learn
+pandas
+numpy
+gunicorn
